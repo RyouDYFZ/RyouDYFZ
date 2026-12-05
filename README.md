@@ -1,4 +1,4 @@
-<p align='center'>
+![Recognize Me](https://github.com/user-attachments/assets/603feda5-49eb-4f20-a4d1-9ada7b0314a1)<p align='center'>
     <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=300&section=header&text=Hi%20there%20👋&fontSize=90&animation=fadeIn&fontAlignY=38&desc=Amour%20de%20Chine&descAlignY=51&descAlign=62"/>
 </p>
 
@@ -34,7 +34,8 @@
     <img width="48" height="48" alt="Darock-Bili" hspace="2" src="https://github.com/user-attachments/assets/16a17514-6ae5-4e43-b8f8-35f8cf0489b2" />
   </a><a href="https://github.com/ClassIsland/ClassIsland">
     <img width="48" height="48" alt="ClassIsland" hspace="2" src="https://github.com/user-attachments/assets/4ac4fb35-8d93-4c2c-8808-4d1a49205d68" />
-  </a>
+  </a><a href="https://github.com/RyouDYFZ/RecognizeMe">
+    <img width="48" height="48" alt="RecognizeMe" src="https://github.com/user-attachments/assets/610ea4d0-bac1-47e2-b913-e454a3b5fe13" />
 </p>
 
 #### And these | 还可以再看看这些哦
